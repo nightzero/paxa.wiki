@@ -1,0 +1,11 @@
+3PP:er använda
+
+CSS template:<br>
+Bluefreedom2 - http://www.minimalistic-design.com/xhtmlcss-templates/bluefreedom-free-xhtmlcss-template/<br>
+<br>
+<br>
+Javascript:<br>
+JQuery - https://jquery.com/ <br>
+JQuery UI - http://jqueryui.com/ <br>
+jquery.timepicker - https://github.com/jonthornton/jquery-timepicker#timepicker-plugin-for-jquery <br>
+<br>
