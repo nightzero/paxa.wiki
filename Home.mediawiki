@@ -9,3 +9,13 @@ JQuery - https://jquery.com/ <br>
 JQuery UI - http://jqueryui.com/ <br>
 jquery.timepicker - https://github.com/jonthornton/jquery-timepicker#timepicker-plugin-for-jquery <br>
 <br>
+<br>
+
+Kvar att göra:<br>
+- System properties i REST backend för databas.<br>
+- Properties i Javascript för rest interface.<br>
+- Uppdatera google access oken till nightzero.duckdns.org<br>
+- Byt namn på database.<br>
+- Skapa upp database på webhotell.<br>
+- Byt namn på rets interface class.<br>
+<br>
