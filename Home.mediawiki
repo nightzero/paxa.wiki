@@ -12,8 +12,10 @@ jquery.timepicker - https://github.com/jonthornton/jquery-timepicker#timepicker-
 <br>
 
 Kvar att göra:<br>
+- HTTPS
 - System properties i REST backend för databas.<br>
 - Byt namn på REST interface class.<br>
 - Flytta fram tidsväljare till aktuell tid.
+- Möjlighet till att boka längre än till dagens slut.
 - Fixa unittest<br>
 <br>
