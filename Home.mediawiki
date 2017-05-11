@@ -15,7 +15,8 @@ Kvar att göra:<br>
 - HTTPS
 - System properties i REST backend för databas.<br>
 - Byt namn på REST interface class.<br>
-- Flytta fram tidsväljare till aktuell tid.
-- Möjlighet till att boka längre än till dagens slut.
+- Fixa bättre 'Unauthorized' felmeddelande.<br>
+- Flytta fram tidsväljare till aktuell tid.<br>
+- Möjlighet till att boka längre än till dagens slut.<br>
 - Fixa unittest<br>
 <br>
