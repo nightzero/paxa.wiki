@@ -12,7 +12,6 @@ jquery.timepicker - https://github.com/jonthornton/jquery-timepicker#timepicker-
 <br>
 
 Kvar att göra:<br>
-- HTTPS
 - System properties i REST backend för databas.<br>
 - Byt namn på REST interface class.<br>
 - Fixa bättre 'Unauthorized' felmeddelande.<br>
@@ -20,3 +19,5 @@ Kvar att göra:<br>
 - Möjlighet till att boka längre än till dagens slut.<br>
 - Fixa unittest<br>
 <br>
+<br>
+På längre sikt behöver back-end byggas om i .NET.
